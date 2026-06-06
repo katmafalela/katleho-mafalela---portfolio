@@ -12,6 +12,7 @@
     "@fontsource/orbitron": "^5.2.6",
     "@fontsource/roboto": "^5.2.6",
     "@google/genai": "^0.14.0",
+    "@vercel/analytics": "^2.0.1",
     "next": "14.2.5",
     "react": "^18",
     "react-dom": "^18",
