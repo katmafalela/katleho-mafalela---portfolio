@@ -15,6 +15,7 @@ import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import Chatbot from "@/components/Chatbot";
 import { personalInfo } from "@/constants";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
   title: "Katleho Mafalela - Portfolio",
@@ -57,6 +58,7 @@ export default function RootLayout({
             })();
           `}
         </Script>
+        <SpeedInsights />
       </body>
     </html>
   );
